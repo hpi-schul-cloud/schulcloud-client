@@ -5,21 +5,12 @@ const contactHelper = require('../helpers/contactHelper');
 
 const router = express.Router();
 
-// read here for updating the tutorials.json: https://docs.dbildungscloud.de/display/Intern/Hilfe-Artikel+aktualisieren
-const tutorials = require('../helpers/content/tutorials.json');
-
 // secure routes
 router.use(authHelper.authChecker);
 
-router.get('/articles', (req, res, next) => {
-	res.render('help/help', {
-		title: res.$t('help.headline.helpSection'),
-		tutorials,
-		userEmail: res.locals.currentUser.source ? '' : res.locals.currentUser.email,
-	});
-});
+router.get('/articles', (req, res) => res.redirect('/help'));
 
-router.get('/', (req, res, next) => res.redirect('/help/articles'));
+router.get('/', (req, res) => res.redirect('/help'));
 
 router.get('/contact', (req, res, next) => {
 	res.render('help/contact', {
@@ -29,19 +20,7 @@ router.get('/contact', (req, res, next) => {
 	});
 });
 
-router.get('/confluence/:id', (req, res, next) => {
-	res.render('help/confluence', {
-		breadcrumbs: [
-			{
-				title: res.$t('help.headline.helpSection'),
-				url: '/help/articles',
-				dataTestId: 'navigate-to-help-article',
-			},
-		],
-		articleId: req.params.id,
-		pageTitle: res.$t('help.headline.helpSection'),
-	});
-});
+router.get('/confluence/:id', (req, res) => res.redirect(`/help/articles/${encodeURIComponent(req.params.id)}`));
 
 router.get('/faq/documents', async (req, res, next) => {
 	const documents = await api(req)
