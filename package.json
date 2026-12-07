@@ -21,7 +21,7 @@
 		"@fullcalendar/moment": "^4.4.2",
 		"@fullcalendar/moment-timezone": "^4.4.2",
 		"@fullcalendar/timegrid": "^4.4.2",
-		"@hpi-schul-cloud/ckeditor": "^3.0.4",
+		"@hpi-schul-cloud/ckeditor": "^3.1.0",
 		"@hpi-schul-cloud/commons": "^2.0.1",
 		"@mdi/font": "^7.4.47",
 		"axios": "^1.18.0",
