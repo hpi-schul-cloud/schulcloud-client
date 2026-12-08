@@ -7,33 +7,19 @@
 	"account": {
 		"button": {
 			"activateNotifications": "Activate notifications",
-			"saveAccountSettings": "Save account settings",
 			"sendTestNotification": "Send test notification"
-		},
-		"error": {
-			"text": {
-				"currentPasswordRequired": "Please enter your current password"
-			}
 		},
 		"global": {
 			"label": {
-				"currentPassword": "Current password:",
-				"newPassword": "New password:",
 				"operatingSystem": "Operating system",
 				"repeatNewPassword": "Repeat new password:"
 			},
 			"text": {
-				"name": "Name",
-				"noThirdPartyProvidersUsed": "No third party providers used",
-				"thirdPartyLogins": "Third party logins"
+				"name": "Name"
 			}
 		},
-		"headline": {
-			"yourAccount": "Your account"
-		},
 		"label": {
-			"notificationSettings": "Notification settings",
-			"providers": "Provider"
+			"notificationSettings": "Notification settings"
 		},
 		"testNotification": {
 			"headline": {
@@ -44,30 +30,7 @@
 			}
 		},
 		"text": {
-			"centralIdentityManagement": "Your user data is automatically synchronized by a identity management (IDM) system. Changes to it can only be made in the source system (e.g. school server or Schulportal) that the data in the IDM is based on. Please contact the local admin of your school to make changes to your user data.",
-			"noDeviceEntered": "No devices entered",
-			"preferencesUpdateError": "There was an error in the preferences!",
-			"preferencesUpdates": "Preferences have been updated!"
-		},
-		"thirdPartyProviders": {
-			"headline": {
-				"thirdPartyProviderLogin": "Third party logins"
-			}
-		},
-		"visibility": {
-			"button": {
-				"save": "Save visibility settings"
-			},
-			"headline": {
-				"settings": "Visibility for rooms"
-			},
-			"label": {
-				"optIn": "Activate visibility in the central directory"
-			},
-			"text": {
-				"description": "Visibility for room invitations",
-				"hint": "Teachers from other schools can easily add you to a cross-school room via the {{themeTitle}} central directory service. Your name is assigned to your school and can be called up in the directory structure under <i>Name of your state &raquo; Name of your school &raquo; your name </i>."
-			}
+			"noDeviceEntered": "No devices entered"
 		}
 	},
 	"administration": {

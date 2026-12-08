@@ -7,33 +7,19 @@
 	"account": {
 		"button": {
 			"activateNotifications": "Activar notificaciones",
-			"saveAccountSettings": "Guardar la configuración de la cuenta",
 			"sendTestNotification": "Enviar notificación de prueba"
-		},
-		"error": {
-			"text": {
-				"currentPasswordRequired": "Por favor, introduzca su contraseña actual"
-			}
 		},
 		"global": {
 			"label": {
-				"currentPassword": "Contraseña actual:",
-				"newPassword": "Nueva contraseña:",
 				"operatingSystem": "Sistema operativo",
 				"repeatNewPassword": "Repetir nueva contraseña:"
 			},
 			"text": {
-				"name": "Nombre",
-				"noThirdPartyProvidersUsed": "No se utilizan proveedores de terceros",
-				"thirdPartyLogins": "Inicios de sesión de terceros"
+				"name": "Nombre"
 			}
 		},
-		"headline": {
-			"yourAccount": "Tu cuenta"
-		},
 		"label": {
-			"notificationSettings": "Configuración de las notificaciones",
-			"providers": "Proveedor"
+			"notificationSettings": "Configuración de las notificaciones"
 		},
 		"testNotification": {
 			"headline": {
@@ -44,30 +30,7 @@
 			}
 		},
 		"text": {
-			"centralIdentityManagement": "Los datos de usuario se sincronizan automáticamente mediante una administración de identidades (IDM). Los cambios en él solo se pueden realizar en el sistema de origen (por ejemplo, el servidor escolar o Schulportal) en el que se basan los datos en el IDM. Ponte en contacto con el administrador local de tu escuela para realizar cambios en tus datos de usuario.",
-			"noDeviceEntered": "No se han introducido dispositivos",
-			"preferencesUpdateError": "¡Ha habido un error en las preferencias!",
-			"preferencesUpdates": "¡Se han actualizado las preferencias!"
-		},
-		"thirdPartyProviders": {
-			"headline": {
-				"thirdPartyProviderLogin": "Inicios de sesión de terceros"
-			}
-		},
-		"visibility": {
-			"button": {
-				"save": "Guardar los ajustes de visibilidad"
-			},
-			"headline": {
-				"settings": "Visibilidad para las salas"
-			},
-			"label": {
-				"optIn": "Activar visibilidad en el directorio central"
-			},
-			"text": {
-				"description": "Visibilidad para invitaciones a salas",
-				"hint": "Los profesores de otros centros pueden añadirte fácilmente a una sala intercolegial a través del servicio de directorio central {{themeTitle}}. Tu nombre se asigna a tu centro educativo y puede consultarse en la estructura del directorio bajo <i>Nombre de tu estado federado &raquo; nombre de tu centro educativo &raquo; tu nombre</i>."
-			}
+			"noDeviceEntered": "No se han introducido dispositivos"
 		}
 	},
 	"administration": {
