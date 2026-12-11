@@ -7,33 +7,19 @@
 	"account": {
 		"button": {
 			"activateNotifications": "Benachrichtigungen aktivieren",
-			"saveAccountSettings": "Accounteinstellungen speichern",
 			"sendTestNotification": "Test-Benachrichtigung senden"
-		},
-		"error": {
-			"text": {
-				"currentPasswordRequired": "Bitte gib dein aktuelles Passwort ein"
-			}
 		},
 		"global": {
 			"label": {
-				"currentPassword": "Aktuelles Passwort:",
-				"newPassword": "Neues Passwort:",
 				"operatingSystem": "Betriebssystem",
 				"repeatNewPassword": "Neues Passwort wiederholen:"
 			},
 			"text": {
-				"name": "Name",
-				"noThirdPartyProvidersUsed": "Keine Drittanbieter genutzt",
-				"thirdPartyLogins": "Drittanbieter-Logins"
+				"name": "Name"
 			}
 		},
-		"headline": {
-			"yourAccount": "Dein Account"
-		},
 		"label": {
-			"notificationSettings": "Benachrichtigungseinstellungen",
-			"providers": "Anbieter"
+			"notificationSettings": "Benachrichtigungseinstellungen"
 		},
 		"testNotification": {
 			"headline": {
@@ -44,30 +30,7 @@
 			}
 		},
 		"text": {
-			"centralIdentityManagement": "Deine Nutzerdaten werden automatisch von einem Identitätsmanagement (IDM) synchronisiert. Änderungen daran können nur in dem Ausgangssystem erfolgen (z.B. Schulserver oder Schulportal), das den Daten im IDM zugrunde liegt. Bitte wende dich an den lokalen Admin deiner Schule, um Änderungen an deinen Nutzerdaten vorzunehmen.",
-			"noDeviceEntered": "Keine Geräte eingetragen",
-			"preferencesUpdateError": "Es ist ein Fehler bei den Präferenzen aufgetreten!",
-			"preferencesUpdates": "Präferenzen wurden aktualisiert!"
-		},
-		"thirdPartyProviders": {
-			"headline": {
-				"thirdPartyProviderLogin": "Drittanbieter-Logins"
-			}
-		},
-		"visibility": {
-			"button": {
-				"save": "Sichtbarkeitseinstellungen speichern"
-			},
-			"headline": {
-				"settings": "Sichtbarkeit für Räume"
-			},
-			"label": {
-				"optIn": "Sichtbarkeit im zentralen Verzeichnis aktivieren"
-			},
-			"text": {
-				"description": "Sichtbarkeit für Einladungen in Räume",
-				"hint": "Lehrkräfte anderer Schulen können dich über den zentralen Verzeichnisdienst der {{themeTitle}} bequem einem schulübergreifenden Raum hinzufügen. Dein Name ist dabei deiner Schule zugeordnet und in der Verzeichnisstruktur unter  <i>Name deines Bundeslandes &raquo; Name deiner Schule &raquo; dein Name</i> aufrufbar."
-			}
+			"noDeviceEntered": "Keine Geräte eingetragen"
 		}
 	},
 	"administration": {

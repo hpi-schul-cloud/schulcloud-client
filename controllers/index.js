@@ -10,7 +10,6 @@ router.use(handlebarsHelper.middleware);
 router.use(require('./login'));
 router.use(require('./registration'));
 
-router.use('/account/', require('./account'));
 router.use('/calendar/', require('./calendar'));
 router.use('/courses/', require('./courses'));
 router.use('/courses/:courseId/topics/', require('./topics'));

@@ -62,60 +62,6 @@ describe('Teams removal from legacy routing', () => {
 		]);
 	});
 
-	it('keeps visibility editable without the old Teams account routes', () => {
-		const router = loadController('account', {
-			express,
-			'../api': () => {},
-			'../helpers/authentication': { authChecker: (req, res, next) => next() },
-		});
-		const routes = router.stack.filter((layer) => layer.route).map((layer) => layer.route);
-		expect(routes.some((route) => route.path === '/visibility' && route.methods.post)).to.equal(true);
-		expect(routes.some((route) => /teams|teamSettings/.test(route.path))).to.equal(false);
-		expect(routes.some((route) => route.path === '/' && route.methods.get)).to.equal(true);
-	});
-
-	[
-		{ discoverable: 'true', expected: true },
-		{ discoverable: undefined, expected: null },
-	].forEach(({ discoverable, expected }) => {
-		it(`preserves the visibility value ${expected}`, async () => {
-			let savedPath;
-			let savedValue;
-			let redirect;
-			let reloaded = false;
-			const router = loadController('account', {
-				express,
-				'../api': () => ({
-					patch: (target, options) => {
-						savedPath = target;
-						savedValue = options.json.discoverable;
-						return Promise.resolve();
-					},
-				}),
-				'../helpers/authentication': {
-					authChecker: (req, res, next) => next(),
-					populateCurrentUser: () => { reloaded = true; },
-				},
-			});
-			const route = router.stack.find((layer) => layer.route?.path === '/visibility').route;
-			await route.stack[0].handle({ body: { discoverable } }, {
-				locals: { currentUser: { _id: 'current-user' } },
-				redirect: (target) => { redirect = target; },
-			});
-			expect(savedPath).to.equal('/users/current-user');
-			expect(savedValue).to.equal(expected);
-			expect(reloaded).to.equal(true);
-			expect(redirect).to.equal('/account/');
-		});
-	});
-
-	it('submits the account visibility form to the neutral route', () => {
-		const template = fs.readFileSync(path.resolve(__dirname, '../../../views/account/settings.hbs'), 'utf8');
-		expect(template).to.include('action="/account/visibility"');
-		expect(template).not.to.include('/account/teamSettings');
-		expect(template).not.to.include('TEACHER_VISIBILITY_FOR_EXTERNAL_TEAM_INVITATION');
-	});
-
 	it('keeps independent file routes without Teams or Nextcloud dependencies', () => {
 		const router = loadController('files', fileDependencies(() => {}));
 		const paths = router.stack.filter((layer) => layer.route).map((layer) => layer.route.path);
@@ -234,7 +180,6 @@ describe('Teams removal from legacy routing', () => {
 			const locale = JSON.parse(fs.readFileSync(localePath, 'utf8'));
 			expect(locale).not.to.have.property('teams');
 			expect(locale.account).not.to.have.property('teams');
-			expect(locale.account.visibility.label.optIn).to.be.a('string');
 			expect(locale.courses.form_importCourse.text.aCourseFolderIsAutomaticallyCreated).to.be.a('string');
 			expect(lodash.get(locale, 'homework._task.label.teamSubmission')).to.be.a('string');
 			expect(locale.homework.label.selectTeamMembers).to.be.a('string');
