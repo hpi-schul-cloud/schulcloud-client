@@ -61,7 +61,6 @@ $(document).ready(() => {
 	const $school = $('.school');
 	const $systems = $('.system');
 	const $modals = $('.modal');
-	const $pwRecoveryModal = $('.pwrecovery-modal');
 	const $submitButton = $('#submit-login');
 	const $loginParams = $('.login-params');
 	const $oauthSystems = $('.oauth-system');
@@ -249,17 +248,6 @@ $(document).ready(() => {
 		}
 		$school.find('option').not(`[value='${id}']`).removeAttr('selected');
 		$school.find(`option[value='${id}']`).attr('selected', true);
-	});
-
-	$('.submit-pwrecovery').on('click', (e) => {
-		e.preventDefault();
-		populateModalForm($pwRecoveryModal, {
-			title: $t('login.popup_resetPw.headline.resetPassword'),
-			closeLabel: $t('global.button.cancel'),
-			submitLabel: $t('login.popup_resetPw.button.resetPassword'),
-			submitDataTestId: 'password-recovery-modal',
-		});
-		$pwRecoveryModal.appendTo('body').modal('show');
 	});
 
 	$modals.find('.close, .btn-close').on('click', () => {
