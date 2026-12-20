@@ -21,8 +21,6 @@ router.use('/pwrecovery/', require('./pwrecovery'));
 router.use('/link/', require('./link'));
 router.use('/community/', require('./community'));
 router.use('/help/', require('./help'));
-router.use('/privacypolicy/', require('./dataprivacy'));
-router.use('/termsofuse/', require('./termsofuse'));
 router.use('/base64Files', require('./base64Files'));
 router.use('/firstLogin', require('./firstLogin'));
 router.use('/forcePasswordChange', require('./forcePasswordChange'));
